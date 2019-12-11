@@ -5,16 +5,10 @@ In the repository, you will find a template code for skin lesion feature extract
 The workflow of the activity is as following.
 1. Fork this repository into your github account (main member)
 2. Fork the repository from the main member into your github account (other members)
-3. Clone the repository in your account to your local machine<br />
-`git clone [your repository url]`<br />
-4. Modify your part of the code in a branch and make commits<br />
-`git add .`<br />
-`git commit -m '[Your commit message]'`<br />
-5. Merge commits in the branch to the master branch<br />
-`git checkout master`<br />
-`git merge [branch name]`<br />
+3. Clone the repository in your account to your local machine
+4. Modify your part of the code in a branch and make commits
+5. Merge commits in the branch to the master branch
 6. Push changes from your local machine to your github account
-`git push origin master`<br />
 7. Make pull request to the repository of the main member. Conflict will arise, solve it.
 8. Update readme file to have a simple complete pipeline
 9. Make pull request to the original repository
